@@ -1,6 +1,6 @@
 Amazoon is an Amazon clone with an extraordinarily lazy name change. It will replicate functionality of Amazon.com, which includes product viewing & purchasing, account creation, shopping cart manipulation, etc.
 
-1.** Hosting on Heroku** (1 Day: 9/4/2021)
+1. **Hosting on Heroku** (1 Day: 9/4/2021)
 2. **New Account Creation / Login / Demo Login** (2 Days: 9/5/2021 - 9/7/2021)
    * Users will be able to create an account and sign in using proper login credentials
    * A Demo Login will be available, through which a user may bypass creating a new account to access account information. 
