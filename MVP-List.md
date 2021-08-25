@@ -22,5 +22,5 @@ Amazoon is an Amazon clone with an extraordinarily lazy name change. It will rep
    * Customers can search for question & answers included on a product landing page
 7. **Production README** (1 Day: 9/15/2021)
 8. **Bonus: Chatbot**
-  * Chatbot to assist customer requests. Ability to address returns, refunds, payment, etc. 
+   * Chatbot to assist customer requests. Ability to address returns, refunds, payment, etc. 
 
