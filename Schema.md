@@ -1,4 +1,4 @@
-# H1 Users
+# Users
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
