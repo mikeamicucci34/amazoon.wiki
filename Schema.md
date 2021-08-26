@@ -92,7 +92,7 @@
 - Reviews belongs to a User
 - Reviews have many helpful indications
 
-#Helpful
+# Helpful
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
