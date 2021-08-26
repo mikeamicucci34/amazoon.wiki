@@ -36,7 +36,7 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | body        | string    | not null              |
-| response_id | string    | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -50,11 +50,13 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | body        | string    | not null              |
+| questions_id| integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 - Responses belong to a question
-- Response belong to a User
+- Response belong to a User 
 
 #Categories
 
@@ -83,10 +85,11 @@
 | title       | string    | not null              |
 | description | text      | not null              |
 | rating      | integer   | not null              |
+| user_id     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-- Review belongs to a User
+- Reviews belongs to a User
 - Reviews have many helpful indications
 
 #Helpful
