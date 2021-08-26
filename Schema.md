@@ -50,7 +50,6 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
 | body        | string    | not null              |
-
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -77,3 +76,25 @@
 - Join table which links user to the products he or she has in the cart
 
 # Reviews
+
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| description | text      | not null              |
+| rating      | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+- Review belongs to a User
+- Reviews have many helpful indications
+
+#Helpful
+
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| helpful     | boolean   | not null              |
+| review_id   | integer   | not null, foreign key |
+
+- Helpful belongs to a review
