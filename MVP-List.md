@@ -14,9 +14,12 @@ Amazoon is an Amazon clone with an extraordinarily lazy name change. It will rep
    * Users can adjust order quantity
    * Users can view items saved for later
    * Checkout functionality including payment request will be included (nonfunctional)
-5. **Comments & Reviews** (2 Days: 9/11/2021 - 9/13/2021)
+5. **Comments, Reviews & Questions** (2 Days: 9/11/2021 - 9/13/2021)
    * Logged in users will be able to leave comments on products
    * Logged in users will be able to rate products on a scale from 0 - 5 stars
+   * Logged in users will be able to leave questions on the product page
+   * Logged in users will be able to answer questions on the product page
+   * Logged in users will be able to indicate whether a review / rating was "helpful"
 6. **Search Function** (1 Day: 9/13/2021 - 9/14/2021)
    * Users will be able to search for different product offerings
    * Customers can search for question & answers included on a product landing page
