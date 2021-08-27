@@ -43,7 +43,7 @@
 - Questions have many responses
 - Questions belong to a User
 
-#Response
+# Response
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -58,7 +58,7 @@
 - Responses belong to a question
 - Response belong to a User 
 
-#Categories
+# Categories
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
@@ -67,7 +67,7 @@
 
 - Category has many products
 
-#Shopping Cart
+# Shopping Cart
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
