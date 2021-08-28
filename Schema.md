@@ -49,7 +49,6 @@
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null              |
 | body        | string    | not null              |
 | questions_id| integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key |
