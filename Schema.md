@@ -37,11 +37,13 @@
 | title       | string    | not null              |
 | body        | string    | not null              |
 | user_id     | integer   | not null, foreign key |
+| product_id  | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 - Questions have many responses
 - Questions belong to a User
+- Questions belong to a Product
 
 # Response
 
@@ -56,7 +58,7 @@
 | updated_at  | datetime  | not null              |
 
 - Responses belong to a question
-- Response belong to a User 
+- Response belong to a User
 
 # Categories
 
@@ -86,11 +88,13 @@
 | description | text      | not null              |
 | rating      | integer   | not null              |
 | user_id     | integer   | not null, foreign key |
+| product_id  | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 - Reviews belongs to a User
 - Reviews have many helpful indications
+- Reviews belong to a Product
 
 # Helpful
 
