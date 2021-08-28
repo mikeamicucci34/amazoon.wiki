@@ -77,7 +77,7 @@
 | user_id     | integer   | not null, foreign key |
 | product_id  | integer   | not null, foreign key |
 
-- Join table which links user to the products he or she has in the cart
+- Join table which links user to the products he or she has in cart
 
 # Reviews
 
