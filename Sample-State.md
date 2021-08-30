@@ -66,8 +66,8 @@
             2: {
                 id: 2,
                 body: 'The battery life is decent; you can listen to ~10 hours of music.',
-                user_id: 1
-                questions_id: 2
+                user_id: 1,
+                questions_id: 2,
                 created_at: "03/23/2021"
             }
         }
