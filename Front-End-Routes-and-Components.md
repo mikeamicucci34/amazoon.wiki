@@ -1,12 +1,12 @@
 * / 
-   * splash
+   * Splash
 * /login
    * SessionForm
 * /signup
    * SessionForm
 * /homepage
    * ProductIndex
-      **  ProductIndexItem
+   * ProductIndexItem
 */product/productId
    * ProductIndexItem
    * QuestionsItemIndex
