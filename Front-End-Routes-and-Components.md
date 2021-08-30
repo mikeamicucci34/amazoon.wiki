@@ -6,7 +6,7 @@
    * SessionForm
 * /homepage
    * ProductIndex
-      * ProductIndexItem
+      **  ProductIndexItem
 */product/productId
    * ProductIndexItem
    * QuestionsItemIndex
