@@ -1,34 +1,49 @@
-# Organization for Frontend Components:
+## Organization for Frontend Components:
+* Root
+   * App
+      * NavSidebar
+          * NavLinks
+      * [ MainComponent ]
 
-* / 
-   * Splash
+
+## If not Logged in: 
 * /login
    * SessionForm
 * /signup
    * SessionForm
-* /homepage
+
+## Either:
+* /
    * ProductIndex
    * ProductIndexItem
+   * SearchBar
 */product/productId
    * ProductIndexItem
-   * QuestionsItemIndex
    * ReviewsItemIndex
 * /cart
    * ProductIndex
       * ProductIndexItem
-* /checkout
-   * ProductIndex
-   * UserProfile
-* /questions
-   * QuestionsItemIndex
-* /questions/new
-   * ProductIndexItem
-   * QuestionForm
-   * QuestionsItemIndex
 * /reviews/new
    * ProductItemIndex
    * ReviewForm
 * /reviews
    * ReviewsItemIndex
+
+## Modals:
+* profileDetails
+* language
+
+## Bonus: 
+
+*/product/productId
+   * QuestionsItemIndex
+* /questions
+   * QuestionsItemIndex
+   * QuestionsSearchBar
+* /questions/new
+   * ProductIndexItem
+   * QuestionForm
+   * QuestionsItemIndex
+
 
 
