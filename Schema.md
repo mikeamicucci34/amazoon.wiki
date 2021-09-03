@@ -126,3 +126,5 @@
 
 - Responses belong to a question
 - Response belong to a User
+- Index on questions_id
+- Index on user_id
