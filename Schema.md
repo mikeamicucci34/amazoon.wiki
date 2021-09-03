@@ -3,7 +3,7 @@
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
+| username        | string    | not null, indexed         |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
@@ -24,7 +24,9 @@
 | description | text      | not null              |
 | price       | integer   | not null              |
 | category_id | string    | not null, foreign key |
-
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+  
 - Products have many reviews
 - Products have many questions
 - Products belong to a category
@@ -64,6 +66,8 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | type        | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 - Category has many products
 
@@ -74,6 +78,8 @@
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
 | product_id  | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 - Join table which links user to the products he or she has in cart
 
@@ -101,5 +107,7 @@
 | id          | integer   | not null, primary key |
 | helpful     | boolean   | not null              |
 | review_id   | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 - Helpful belongs to a review
