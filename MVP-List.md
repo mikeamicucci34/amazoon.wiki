@@ -10,7 +10,7 @@ Amazoon is an Amazon website clone. It will replicate functionality of Amazon.co
    * Logged in users will be able to see recently viewed items
 4. **Cart** (2 Days: 9/9/2021 - 9/11/2021)
    * Logged in users will be able to see any persisting items in cart from a previous viewing
-   * Users will be able to add, delete and save items for later within the shopping cart
+   * Users will be able to update, delete and save items for later within the shopping cart
    * Users can adjust order quantity
    * Users can view items saved for later
    * Checkout functionality including payment request will be included (nonfunctional)
