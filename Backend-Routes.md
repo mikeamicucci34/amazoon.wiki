@@ -6,7 +6,8 @@
 ## API Endpoints
 
 ### `users`
-- `GET /api/users` : shows user info including what is in their cart as part of their profile
+- `GET /api/users/:id` : shows user profile information (address, email, etc.)
+- `PATCH /api/users/:id` : ability to edit the user's profile (address, email, etc.)
 - `POST /api/users` : creates new user 
 
 ### `session`
@@ -14,21 +15,24 @@
 - `DELETE /api/session` : log out
 
 ### `products`
-- `GET /api/products` : returns all products listed on site
-- `GET /api/products/:id` : return a specific product, this will be the product landing page information (ex. specs)
+- `GET /api/products` : returns all products listed on site, returns a side bar, which users can click into (shows categories and quick links to user profile), navbar with best sellers, home improvement, Outdoor Recreation. 
+- `GET /api/products/:id` : return a specific product, this will be the product landing page information (ex. product specs, images, price...)
+- `GET /api/categories/:category_id/products` : returns a list of products based on the category a user navigates to (include categories in navbar)
 
 ### `categories`
-- `GET /api/categories` : returns list of categories
+
+### `shopping_cart`
+- `GET /api/carts` : returns all items in a users cart
+- `POST /api/carts` : users will be able to add items to their cart
 
 ### `reviews`
-- `GET /api/reviews` : shows all reviews for a specific product
-- `POST /api/reviews` : create new review for a product
+- `GET /api/product/product_id/reviews` : shows all reviews for a specific product
 - `PATCH /api/reviews/:id` : edit existing review for a product (only do so if you are the poster)
 - `DELETE /api/reviews/:id` : create new review for a product (only do so if you are the poster)
 
 ### `helpful`
-- `POST /api/helpful/:id` : mark a product review as helpful
-- `DELETE /api/helpful/:id` : unmark a product review as helpful
+- `POST /api/helpfuls` : mark a product review as helpful
+- `DELETE /api/helpfuls/:id` : unmark a product review as helpful
 
 ## Bonus Routes
 
@@ -40,7 +44,7 @@
 - `PATCH /api/questions/:id` : Edit questions for a specific product (only do so if you are the poster)
 
 ### `response`
-- `POST /api/response` : create a new response for a specific question
-- `GET /api/response/:id` : return a response for a specific question
-- `PATCH /api/response/:id` : edit a response on a question (only do so if you are the poster)
-- `DELETE /api/response/:id` : delete a response on a question (only do so if you are the poster)
+- `POST /api/responses` : create a new response for a specific question
+- `GET /api/responses/:id` : return a response for a specific question
+- `PATCH /api/responses/:id` : edit a response on a question (only do so if you are the poster)
+- `DELETE /api/responses/:id` : delete a response on a question (only do so if you are the poster)
