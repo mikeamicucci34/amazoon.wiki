@@ -39,7 +39,7 @@
 * language
 
 ## Bonus: 
-*`/product/productId`
+* `/product/productId`
    * QuestionsItemIndex
 * `/questions`
    * QuestionsItemIndex
