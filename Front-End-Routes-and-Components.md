@@ -17,7 +17,7 @@
    * `ProductIndex`
    * `ProductIndexItem`
    * `SearchBar`
-*`/product/productId`
+* `/product/productId`
    * `ProductIndexItem`
    * `ReviewsItemIndex`
 * `/cart`
