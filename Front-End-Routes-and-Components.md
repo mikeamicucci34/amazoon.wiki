@@ -27,14 +27,18 @@
    * ProductItemIndex
    * ReviewForm
 * /reviews
+   * ProductItemIndex
    * ReviewsItemIndex
+
+## If Logged in:
+* /users/:user_id
+    * UserInfo
 
 ## Modals:
 * profileDetails
 * language
 
 ## Bonus: 
-
 */product/productId
    * QuestionsItemIndex
 * /questions
