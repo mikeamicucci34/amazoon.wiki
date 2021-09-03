@@ -14,8 +14,8 @@
 - `DELETE /api/session` : log out
 
 ### `products`
-- `GET /api/categories/products` : returns all products listed on site
-- `GET /api/categories/products/:id` : return a specific product, this will be the product landing page information (ex. specs)
+- `GET /api/products` : returns all products listed on site
+- `GET /api/products/:id` : return a specific product, this will be the product landing page information (ex. specs)
 
 ### `categories`
 - `GET /api/categories` : returns list of categories
