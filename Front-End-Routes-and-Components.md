@@ -9,7 +9,7 @@
 ## If not Logged in: 
 * `/login`
    * `SessionForm`
-* /signup
+* `/signup`
    * SessionForm
 
 ## Either:
