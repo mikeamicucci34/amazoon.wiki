@@ -1,4 +1,4 @@
-# `users`
+## `users`
 
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
@@ -18,7 +18,7 @@
 - Index on email, unique: true
 - Index on session_token, unique: true
 
-# `products`
+## `products`
 
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
