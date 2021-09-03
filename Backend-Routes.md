@@ -7,26 +7,25 @@
 
 ### `users`
 - `GET /api/users/:id` : shows user profile information (address, email, etc.)
-- `PATCH /api/users/:id` : ability to edit the user's profile (address, email, etc.)
-- `POST /api/users` : creates new user 
+- `PATCH /api/users/:id` : ability to edit the user's profile (address, email, etc.) current user must match user_id.
+- `POST /api/users` : creates new user, sign up a new user 
 
 ### `session`
 - `POST /api/session` : log in 
 - `DELETE /api/session` : log out
 
 ### `products`
-- `GET /api/products` : returns all products listed on site, returns a side bar, which users can click into (shows categories and quick links to user profile), navbar with best sellers, home improvement, Outdoor Recreation. 
+- `GET /api/products` : returns all products listed on site, returns a side bar, which users can click into (shows categories and quick links to user profile), navbar (with best sellers, home improvement, Outdoor Recreation), and search feature
 - `GET /api/products/:id` : return a specific product, this will be the product landing page information (ex. product specs, images, price...)
 - `GET /api/categories/:category_id/products` : returns a list of products based on the category a user navigates to (include categories in navbar)
-
-### `categories`
+- `GET /api/products/search` custom search route which returns products based on a user's search. 
 
 ### `shopping_cart`
 - `GET /api/carts` : returns all items in a users cart
 - `POST /api/carts` : users will be able to add items to their cart
 
 ### `reviews`
-- `GET /api/product/product_id/reviews` : shows all reviews for a specific product
+- `GET /api/reviews` : shows all reviews for a specific product
 - `PATCH /api/reviews/:id` : edit existing review for a product (only do so if you are the poster)
 - `DELETE /api/reviews/:id` : create new review for a product (only do so if you are the poster)
 
@@ -40,7 +39,7 @@
 
 ### `questions`
 - `POST /api/questions` : create question for a specific product
-- `GET /api/questions/:id` : returns questions for a specific product
+- `GET /api/questions/` : returns questions for a specific product
 - `PATCH /api/questions/:id` : Edit questions for a specific product (only do so if you are the poster)
 
 ### `response`
