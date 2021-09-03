@@ -17,8 +17,9 @@
 ### `products`
 - `GET /api/products` : returns all products listed on site, returns a side bar, which users can click into (shows categories and quick links to user profile), navbar (with best sellers, home improvement, Outdoor Recreation), and search feature
 - `GET /api/products/:id` : return a specific product, this will be the product landing page information (ex. product specs, images, price...)
-- `GET /api/categories/:category_id/products` : returns a list of products based on the category a user navigates to (include categories in navbar)
+- `GET /api/products` : returns a list of products based on the category a user navigates to (include categories in navbar)
 - `GET /api/products/search` custom search route which returns products based on a user's search. 
+- `GET /api/categories/:category_id/products` displays products for a given category.
 
 ### `shopping_cart`
 - `GET /api/carts` : returns all items in a users cart
