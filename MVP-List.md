@@ -1,4 +1,4 @@
-Amazoon is an Amazon clone with an extraordinarily lazy name change. It will replicate functionality of Amazon.com, which includes product viewing & purchasing, account creation, shopping cart manipulation, etc.
+Amazoon is an Amazon website clone. It will replicate functionality of Amazon.com, which includes product viewing & purchasing, account creation, shopping cart manipulation, etc.
 
 1. **Hosting on Heroku** (1 Day: 9/4/2021)
 2. **New Account Creation / Login / Demo Login** (2 Days: 9/5/2021 - 9/7/2021)
